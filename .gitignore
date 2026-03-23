@@ -1,0 +1,7 @@
+.DS_Store
+.build/
+voice-transcriber-service
+whisper.cpp/
+*.wav
+*.aiff
+*.webm
